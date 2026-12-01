@@ -2,7 +2,7 @@
 
 Personal academic website of **Prasiddha Siwakoti**, Ph.D. student in Electrical Engineering at West Virginia University.
 
-Live at **https://agyat4.github.io**
+Live at **https://sprasiddha.github.io**
 
 Built with [Hugo](https://gohugo.io) (v0.136.5 extended) and the [Hugo Blox](https://hugoblox.com) `blox-tailwind` theme, and deployed to GitHub Pages by `.github/workflows/publish.yaml` on every push to `main`.
 
