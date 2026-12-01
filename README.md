@@ -1,4 +1,4 @@
-# agyat4.github.io
+# sprasiddha.github.io
 
 Personal academic website of **Prasiddha Siwakoti**, Ph.D. student in Electrical Engineering at West Virginia University.
 
